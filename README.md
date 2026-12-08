@@ -148,6 +148,7 @@ This topic studies how general-purpose LLM/VLM agents operate robots through con
 
 - [Post](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html) — **Robot-Use Agents**, Phillip Isola · 2026.09. A perspective on general-purpose agents using robot sensor and actuator APIs, including deployment, latency, and reliability.
 - [Awesome-Astra-Embodied-AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI) — Community collection of GPT-6 Astra robotics demonstrations and workflows, including robot control, policy calls, simulation reconstruction, and RL training.
+- [SpecStream](https://specstream.ai) - Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
 
 ---
 
